@@ -1,0 +1,161 @@
+/* @import url("https://fonts.googleapis.com/css2?family=cairo:wght@200;300;400;500;700;800;900&display=swap"); */
+
+@media print{
+    /* *{
+        font-family: "cairo",sans-serif!important;
+    } */
+    @page {
+        size: auto;
+    }
+
+    
+    .invoice_row.card .card-body {
+        float: left;
+        margin-bottom: 2%;
+    }
+
+
+    #div_print .card-body.image_logo_print{
+        float: right;
+        text-align: right;
+        display: block;
+    }
+    #div_print .invoice_row.card .card-body .table {
+        float: left;
+        width: 100%!important;
+        margin-bottom: 2%;
+        /* table-layout: fixed; */
+        border-top: none;
+        border-right: none;
+        border-left:none;
+        text-align: left;
+    }
+
+    #div_print .invoice_row.card .card-body .table td{
+        border-left: none;
+        border-bottom: none;
+        text-align: left;
+        font-size: 13px;
+        padding: 2px;
+        display: block;
+    }
+
+
+    .image_logo_print img{margin:0 5%;
+    width: 200px;}
+
+    .table{
+        /* table-layout: fixed; */
+        /* background-color: tomato; */
+        direction: ltr;
+        font-size: 11px;
+        border-top: 1px solid #eee;
+        border-right: 1px solid #eee;
+        border-left: 1px solid #eee;
+        width: 100%;
+        text-align: center;
+        color: black;
+       
+    }
+    .card-label{
+        text-align: center;
+        font-size: 18px;
+        border: 1px solid #eee;
+        margin: 0;
+        padding: 2%;
+        font-weight: 600;
+    }
+
+    .title-table{
+        text-align: center;
+        font-size: 18px;
+        border: 1px solid #eee;
+        margin: 0;
+        padding: 2%;
+        font-weight: 600;
+        border-right: none;
+    }
+
+    table tr th{
+        font-size: 12px;
+        font-weight: 500;
+        border-left: 1px solid #eee;
+        border-bottom: 1px solid #eee;
+        /* background-color: #c4c4c4; */
+        padding: 1%;
+        text-align: center;
+        font-weight: 600;
+    }
+
+    .footer_print_table th , .footer_print_table td{
+        background-color: rgb(242, 242, 242);
+        font-weight: 600;
+    }
+
+
+    .notes_print p{text-align: left;
+    font-size: 15px;
+margin-top: 5%;}
+    
+/* #div_print #kt_customers_table tr td{
+    background-color: #fff;
+text-align: left;
+} */
+    td{
+        padding: 1%;
+        padding-right: 1%;
+        border-left: 1px solid #eee;
+        border-bottom: 1px solid #eee;
+        text-align: center;
+    }
+    td img{
+        width: 80px;
+    }
+    td:last-child{
+        /*border-bottom: none;*/
+    }
+    th:first-child{
+        border-left: none;
+    }
+    td:first-child{
+        border-left: none;
+    }
+
+
+    a ,button, .no-print, .alert{
+        display: none;
+    }
+
+    .ucare-title.show-print{
+        display: block;
+    text-align: center;
+    font-weight: 800;
+    color: #000;
+    font-size: 25px;
+    margin: 25px 0 8px;}
+
+    .container-table{
+        text-align: center;
+        padding-top: 10px;
+        font-family: "cairo",sans-serif!important;
+    }
+    .print_logo{
+        /* border-bottom: 1px solid #eee; */
+        padding-bottom: 5px;
+        text-align: right;
+    }
+    .print_logo img{
+        width: 180px;
+    }
+    .main_content{
+        /*border: 1px solid #eee;*/
+
+    }
+
+    .print_footer{
+        margin-top: 20px; float: left;
+        color: #EBEDF3;
+
+    }
+
+}
